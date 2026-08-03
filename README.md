@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Sabit Bin Ahad
 
-<!--
-**sabitbinahad/sabitbinahad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 AI Automation Engineer & Full Stack Developer
 
-Here are some ideas to get you started:
+I am passionate about building intelligent web applications, AI-powered automation, and scalable software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Node.js
+- Express.js
+- PostgreSQL
+- Python
+- Git & GitHub
+- AI Automation
+- n8n
+- REST APIs
+
+---
+
+## 🌱 Currently Learning
+
+- AI Agents
+- Advanced React
+- System Design
+- Cloud Deployment
+
+---
+
+## 🎯 Goals
+
+- Build impactful AI products
+- Contribute to Open Source
+- Work with international clients
+- Launch my own SaaS company
+
+---
+
+## 📫 Connect with Me
+
+GitHub: https://github.com/sabitbinahad
